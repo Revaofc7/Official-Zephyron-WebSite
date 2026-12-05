@@ -1,0 +1,31 @@
+:root {
+  --bg: #0c0c0d;
+  --panel: #181819;
+  --ink: #fafafa;
+  --muted: #c4c4c7;
+  --line: #ffffff2b;
+}
+.top-inner { background-color: #131314ed; border-color: #ffffff35; }
+.navigation a { color: #dedee0; }
+.hero h1 { font-size: clamp(3.1rem, 6.05vw, 6.7rem); }
+.hero-release span { color: #d3d3d6; }
+.showcase { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: clamp(12px, 3vw, 28px); }
+.showcase .card { min-width: 0; padding: clamp(15px, 3vw, 40px); overflow: clip; }
+.showcase h2 { font-size: clamp(2.4rem, 5vw, 4.65rem); }
+.showcase .eyebrow { color: #dedee2; }
+.sticker-showcase { color: #fff; background: radial-gradient(ellipse at 50% 45%,#46464c,#202024 55%,#161618 85%); }
+.sticker-stage { display: grid; grid-template-rows: minmax(0, 1fr); place-items: center; margin: 8px auto 0; height: clamp(175px, 28vw, 320px); }
+.sticker-stage img { width: 100%; height: 100%; min-height: 0; object-fit: contain; filter: drop-shadow(0 10px 18px #0007); }
+.sticker-caption { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 12px 0 13px; }
+.sticker-caption span { color: #d2d2d7; font-size: .92rem; }
+.sticker-thumbs { display: grid; grid-template-columns: repeat(6,minmax(0,1fr)); gap: 5px; }
+.sticker-thumbs button { display: grid; place-items: center; min-width: 0; aspect-ratio: 1; border-radius: 11px; border: 1px solid #ffffff29; background: #161618; padding: 3px; transition: transform .2s ease, background-color .18s ease; }
+.sticker-thumbs button img { width: 100%; height: auto; aspect-ratio: 1; object-fit: contain; }
+.sticker-thumbs button:hover { transform: translateY(-2px); background: #44444a; }
+.sticker-thumbs button[aria-pressed=true] { border-color: white; background: #57575d; }
+@media (prefers-reduced-motion: no-preference) {
+  .sticker-thumbs button:active { transform: scale(.96); }
+}
+@media (max-width: 550px) {
+  .sticker-stage { height: min(56vw, 266px); }
+}
