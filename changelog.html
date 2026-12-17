@@ -3,28 +3,25 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#0b0b0b">
-  <meta name="description" content="Версия 26.3.0 для Windows и версия для Android.">
+  <meta name="theme-color" content="#05070a">
+  <meta name="description" content="Обновления Zephyron для Android V27.0.0 и Windows 26.3.0.">
   <title>Обновления — Zephyron</title>
-  <link rel="icon" href="assets/icon.png">
-  <link rel="stylesheet" href="site.css">
-  <link rel="stylesheet" href="refined.css">
-  <link rel="stylesheet" href="prism.css">
-  <link rel="stylesheet" href="terminal.css">
+  <link rel="icon" href="assets/mark.png">
+  <link rel="stylesheet" href="mercury.css">
   <script src="preferences.js"></script>
   <script src="translations.js" defer></script>
   <script src="site.js" defer></script>
 </head>
-<body class="inner-page">
+<body class="inner-page changelog">
   <a class="skip" href="#main">К содержанию</a>
   <header class="top">
     <div class="wrap top-inner">
-      <a class="brand" href="index.html"><img src="assets/wordmark.webp" width="680" height="114" alt="Zephyron"></a>
+      <a class="brand" href="index.html"><img src="assets/wordmark.png" width="1202" height="206" alt="Zephyron"></a>
       <nav class="navigation" aria-label="Основное меню"><a href="index.html">Главная</a><a href="games.html">Игры</a><a href="changelog.html" aria-current="page">Обновления</a><a href="technologies.html">Технологии</a><a href="news.html">Новости</a></nav>
-      <details class="mobile-menu"><summary>Меню</summary><nav aria-label="Основное меню"><a href="index.html">Главная</a><a href="games.html">Игры</a><a href="changelog.html" aria-current="page">Обновления</a><a href="technologies.html">Технологии</a><a href="news.html">Новости</a></nav></details>
+      <details class="mobile-menu"><summary><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h18M3 16h18"/></svg><span class="sr-only">Меню</span></summary><nav aria-label="Основное меню"><a href="index.html">Главная</a><a href="games.html">Игры</a><a href="changelog.html" aria-current="page">Обновления</a><a href="technologies.html">Технологии</a><a href="news.html">Новости</a></nav></details>
       <div class="header-actions">
         <details class="preferences">
-          <summary class="preference-toggle"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round"><path d="M4 7h3m5 0h8M4 17h8m5 0h3"/><circle cx="9.5" cy="7" r="2.5"/><circle cx="14.5" cy="17" r="2.5"/></svg><span class="sr-only">Настройки сайта</span><span class="pref-code" aria-hidden="true" data-lang-code>RU</span></summary>
+          <summary class="preference-toggle"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5a15 15 0 0 0 0 19 15 15 0 0 0 0-19Z"/></svg><span class="sr-only">Настройки сайта</span><span class="pref-code" aria-hidden="true" data-lang-code>RU</span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary>
           <div class="preference-panel">
             <section aria-labelledby="pref-theme"><h2 id="pref-theme">Тема сайта</h2><div class="theme-options">
               <button type="button" data-theme-option="base" aria-pressed="true"><i></i><span>Базовая</span></button>
@@ -38,25 +35,40 @@
             </div></section>
           </div>
         </details>
-        <a class="capsule white top-cta" href="downloads.html">Загрузки</a>
+        <a class="capsule white top-cta" href="downloads.html"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg>Загрузки</a>
       </div>
     </div>
   </header>
-  <main id="main"><section class="page-head wrap">
-  <p class="eyebrow">Журнал версий</p><h1>Обновления Zephyron</h1><p class="intro">Новые функции в клиентах для ПК и телефона.</p><nav class="actions" aria-label="Перейти к версии"><a class="capsule glass" href="#windows">Windows</a><a class="capsule glass" href="#android">Android</a></nav>
+  <main id="main">
+<section class="page-head wrap">
+  <p class="eyebrow">Журнал версий</p><h1>Обновления Zephyron</h1><p class="intro">Новые функции в клиентах для ПК и телефона.</p><nav class="actions" aria-label="Перейти к версии"><a class="capsule glass" href="#android">Android</a><a class="capsule glass" href="#windows">Windows</a></nav>
+</section>
+<section class="wrap card release-entry" id="android">
+  <p class="eyebrow">Android</p>
+  <h2>V27.0.0</h2>
+  <p class="intro">Крупнейшее обновление дизайна за всю историю Zephyron для Android.</p>
+  <div class="feature-list">
+    <article><h3>Жидкий металл</h3><p>У фирменного знака Z появились объём и серебристые блики. Они напоминают свет на поверхности жидкого металла.</p></article>
+    <article><h3>Матовое стекло</h3><p>Сквозь полупрозрачные панели видны оттенки фона. Размытие отделяет кнопки от переписки.</p></article>
+    <article><h3>Плавные переходы</h3><p>Когда открываешь чат и возвращаешься к списку бесед, анимация связывает два экрана в одно движение.</p></article>
+  </div>
+  <div class="actions">
+    <a class="capsule white" href="android.html">Установка на Android</a>
+    <a class="capsule glass" href="news-item.html?id=android-27-0-0">Об обновлении</a>
+  </div>
 </section>
 <section class="wrap card release-entry" id="windows"><div class="release-meta"><p class="eyebrow">Windows</p><p><time datetime="2026-12-03">3 декабря 2026</time></p></div>
   <h2>26.3.0</h2><p class="version">Сборка 116</p><div class="feature-list"><article><h3>Видеозвонки</h3><p>Включай и выключай камеру во время звонка в Windows-клиенте. Голосовой режим по-прежнему доступен.</p></article><article><h3>Новые стикеры</h3><p>В клиенте появились новые стикеры. Фирменный набор Скайри собран в галерее.</p></article><article><h3>Обновлённое оформление</h3><p>В этой версии доработали внешний вид Windows-клиента.</p></article></div>
   <div class="actions"><a class="capsule white" href="windows.html">Установка на Windows</a></div>
 </section>
-<section class="wrap card release-entry content-bottom" id="android"><p class="eyebrow">Android</p><h2>26.0.2</h2>
+<section class="wrap card release-entry content-bottom" id="android-26-0-2"><p class="eyebrow">Предыдущая версия для Android</p><h2>26.0.2</h2>
   <p class="intro">Версия Zephyron для Android с личными чатами и голосовыми звонками.</p>
-  <a class="capsule white" href="android.html">Установка на Android</a>
+  <a class="capsule glass" href="https://github.com/Revaofc7/zephyron-downloads/releases/download/V26.0.2_Mobile/zephyron_android_V26.0.2.apk">APK · V26.0.2</a>
 </section>
 </main>
   <footer class="footer">
     <div class="wrap footer-inner">
-      <div><a class="brand" href="index.html"><img src="assets/wordmark.webp" width="680" height="114" alt="Zephyron"></a><p>Мессенджер для Windows и Android.</p></div>
+      <div><a class="brand" href="index.html"><img src="assets/wordmark.png" width="1202" height="206" alt="Zephyron"></a><p>Мессенджер для Windows и Android.</p></div>
       <nav aria-label="Разделы сайта">
         <a href="downloads.html">Загрузки</a><a href="news.html">Новости</a><a href="changelog.html">Обновления</a>
         <a href="technologies.html">Технологии</a><a href="games.html">Игры</a>

@@ -3,30 +3,29 @@
   const button = ticker.querySelector('.dispatch-toggle');
   const motion = matchMedia('(prefers-reduced-motion: reduce)');
   const t = window.ZephyronLocale.text;
-  let paused = false;
+  let paused = motion.matches;
 
-  function updateButton() {
-    const label = t(paused ? 'Запустить ленту' : 'Остановить ленту');
-    button.setAttribute('aria-label', label);
-    button.setAttribute('title', label);
+  function label() {
+    const text = t(paused ? 'Включить анимацию' : 'Остановить анимацию');
+    button.setAttribute('aria-label', text);
+    button.title = text;
     button.setAttribute('aria-pressed', String(paused));
+  }
+
+  function update() {
+    // When motion is disabled the strip remains manually scrollable.
+    ticker.classList.toggle('is-moving', !motion.matches || !paused);
     ticker.toggleAttribute('data-paused', paused);
+    document.body.classList.toggle('motion-paused', paused);
+    document.dispatchEvent(new CustomEvent('zephyron-motion', {detail: {paused}}));
+    label();
   }
 
-  function updateMotion() {
-    ticker.classList.toggle('is-moving', !motion.matches);
-  }
-
-  button.addEventListener('click', () => {
-    paused = !paused;
-    updateButton();
-  });
-  document.addEventListener('zephyron-language', updateButton);
-  motion.addEventListener('change', updateMotion);
+  button.addEventListener('click', () => { paused = !paused; update(); });
+  document.addEventListener('zephyron-language', label);
+  motion.addEventListener('change', () => { paused = motion.matches; update(); });
   if ('IntersectionObserver' in window) {
-    const observer = new IntersectionObserver(([entry]) => ticker.classList.toggle('in-frame', entry.isIntersecting));
-    observer.observe(ticker);
+    new IntersectionObserver(([entry]) => ticker.classList.toggle('in-frame',entry.isIntersecting)).observe(ticker);
   } else ticker.classList.add('in-frame');
-  updateMotion();
-  updateButton();
+  update();
 })();

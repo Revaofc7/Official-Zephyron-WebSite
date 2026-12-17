@@ -1,6 +1,6 @@
 (() => {
   const root = document.documentElement;
-  const themes = { base: '#0c0c0d', tiffany: '#071211', white: '#f5f6f7' };
+  const themes = { base: '#05070a', tiffany: '#041312', white: '#eff2f5' };
   const languages = ['ru', 'en', 'es'];
   const query = new URLSearchParams(location.search);
   function remembered(key) {
@@ -98,6 +98,12 @@
       if (event.key !== 'Escape' || !preferences.open) return;
       preferences.open = false;
       toggle.focus();
+    });
+    mobileMenu.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && mobileMenu.open) {
+        mobileMenu.open=false;
+        mobileMenu.querySelector('summary').focus();
+      }
     });
     syncButtons();
     syncLinks();

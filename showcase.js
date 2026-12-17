@@ -27,8 +27,8 @@
         ready.alt = chosen.getAttribute('aria-label');
         stage.replaceChildren(ready);
         if (!lessMotion.matches && typeof ready.animate === 'function') {
-          ready.animate([{ opacity: 0.3, transform: 'translateY(7px) scale(.965)' }, { opacity: 1, transform: 'none' }],
-            { duration: 310, easing: 'cubic-bezier(.2,.8,.2,1)' });
+          ready.animate([{ opacity: 0.3, transform: 'translateY(12px) scale(.82) rotate(-8deg)' }, { opacity: 1, transform: 'none' }],
+            { duration: 520, easing: 'cubic-bezier(.17,1.35,.35,1)' });
         }
       }
       const decoded = typeof image.decode === 'function' ? image.decode() : Promise.resolve();
@@ -40,8 +40,20 @@
       label.textContent = name;
       stage.querySelector('img').alt = name;
     });
+    let startX, startY;
+    stage.addEventListener('pointerdown', e => {
+      startX=e.clientX;
+      startY=e.clientY;
+      stage.setPointerCapture(e.pointerId);
+    });
+    stage.addEventListener('dragstart', e => e.preventDefault());
+    stage.addEventListener('pointerup', e => {
+      const dx=e.clientX-startX;
+      if(Math.abs(dx)>40 && Math.abs(dx)>Math.abs(e.clientY-startY))
+        select((selection+buttons.length-Math.sign(dx))%buttons.length);
+    });
     buttons.forEach((button, index) => {
-      button.addEventListener('click', () => select(index));
+      button.addEventListener('click', () => select(index, true));
       button.addEventListener('keydown', event => {
         const movement = { ArrowLeft: -1, ArrowRight: 1, ArrowUp: -6, ArrowDown: 6 }[event.key];
         if (movement === undefined && event.key !== 'Home' && event.key !== 'End') return;

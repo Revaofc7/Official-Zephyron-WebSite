@@ -24,9 +24,20 @@
       if (!entry.isIntersecting) continue;
       observer.unobserve(entry.target);
       if (entry.target.hasAttribute('data-gauge')) entry.target.classList.add('in-view');
-      entry.target.animate([{ transform: 'translateY(9px)', opacity: .8 }, { transform: 'none', opacity: 1 }],
-        { duration: 450, easing: 'cubic-bezier(.2,.8,.2,1)' });
+      entry.target.animate([{ transform: 'translateY(22px)', opacity: .36 }, { transform: 'none', opacity: 1 }],
+        { duration: 680, easing: 'cubic-bezier(.2,.8,.2,1)' });
     }
   }, { threshold: .12 });
   items.forEach(item => observer.observe(item));
 })();
+
+// A soft reflection follows the pointer on glass surfaces.
+if (matchMedia('(hover:hover) and (prefers-reduced-motion:no-preference)').matches) {
+  for (const card of document.querySelectorAll('.card')) {
+    card.addEventListener('pointermove',event=>{
+      const rect=card.getBoundingClientRect();
+      card.style.setProperty('--x',event.clientX-rect.left+'px');
+      card.style.setProperty('--y',event.clientY-rect.top+'px');
+    });
+  }
+}

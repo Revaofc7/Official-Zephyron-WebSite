@@ -3,28 +3,26 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#0b0b0b">
-  <meta name="description" content="Чаты, группы и звонки в Zephyron.">
+  <meta name="theme-color" content="#05070a">
+  <meta name="description" content="Zephyron V27.0.0 для Android — крупнейшее обновление дизайна мобильного приложения.">
   <title>Мессенджер для Windows и Android — Zephyron</title>
-  <link rel="icon" href="assets/icon.png">
-  <link rel="stylesheet" href="site.css">
-  <link rel="stylesheet" href="refined.css">
-  <link rel="stylesheet" href="prism.css">
-  <link rel="stylesheet" href="terminal.css">
+  <link rel="icon" href="assets/mark.png">
+  <link rel="stylesheet" href="mercury.css">
   <script src="preferences.js"></script>
   <script src="translations.js" defer></script>
-  <script src="site.js" defer></script><script src="showcase.js" defer></script><script src="ticker.js" defer></script>
+  <script src="site.js" defer></script><script src="metal.js" defer></script>
+  <script src="showcase.js" defer></script><script src="ticker.js" defer></script>
 </head>
 <body class="home">
   <a class="skip" href="#main">К содержанию</a>
   <header class="top">
     <div class="wrap top-inner">
-      <a class="brand" href="index.html"><img src="assets/wordmark.webp" width="680" height="114" alt="Zephyron"></a>
+      <a class="brand" href="index.html"><img src="assets/wordmark.png" width="1202" height="206" alt="Zephyron"></a>
       <nav class="navigation" aria-label="Основное меню"><a href="index.html" aria-current="page">Главная</a><a href="games.html">Игры</a><a href="changelog.html">Обновления</a><a href="technologies.html">Технологии</a><a href="news.html">Новости</a></nav>
-      <details class="mobile-menu"><summary>Меню</summary><nav aria-label="Основное меню"><a href="index.html" aria-current="page">Главная</a><a href="games.html">Игры</a><a href="changelog.html">Обновления</a><a href="technologies.html">Технологии</a><a href="news.html">Новости</a></nav></details>
+      <details class="mobile-menu"><summary><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h18M3 16h18"/></svg><span class="sr-only">Меню</span></summary><nav aria-label="Основное меню"><a href="index.html" aria-current="page">Главная</a><a href="games.html">Игры</a><a href="changelog.html">Обновления</a><a href="technologies.html">Технологии</a><a href="news.html">Новости</a></nav></details>
       <div class="header-actions">
         <details class="preferences">
-          <summary class="preference-toggle"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round"><path d="M4 7h3m5 0h8M4 17h8m5 0h3"/><circle cx="9.5" cy="7" r="2.5"/><circle cx="14.5" cy="17" r="2.5"/></svg><span class="sr-only">Настройки сайта</span><span class="pref-code" aria-hidden="true" data-lang-code>RU</span></summary>
+          <summary class="preference-toggle"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5a15 15 0 0 0 0 19 15 15 0 0 0 0-19Z"/></svg><span class="sr-only">Настройки сайта</span><span class="pref-code" aria-hidden="true" data-lang-code>RU</span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary>
           <div class="preference-panel">
             <section aria-labelledby="pref-theme"><h2 id="pref-theme">Тема сайта</h2><div class="theme-options">
               <button type="button" data-theme-option="base" aria-pressed="true"><i></i><span>Базовая</span></button>
@@ -38,40 +36,49 @@
             </div></section>
           </div>
         </details>
-        <a class="capsule white top-cta" href="downloads.html">Загрузки</a>
+        <a class="capsule white top-cta" href="downloads.html"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg>Загрузки</a>
       </div>
     </div>
   </header>
-  <main id="main"> 
+  <main id="main">
 <section class="hero">
+  <div class="art" aria-hidden="true"><canvas id="metal"></canvas></div>
   <div class="wrap hero-grid">
     <div class="hero-content">
-      <a class="hero-release" href="changelog.html#windows">Windows 26.3.0<span>Что нового</span></a>
-      <h1>Свои.<br> Всегда рядом.</h1>
-      <p class="intro">Чаты, группы и звонки в Zephyron. На компьютере и на телефоне.</p>
-      <div class="actions"><a class="capsule white" href="downloads.html">Выбрать платформу</a><a class="capsule glass" href="#skyri">Стикеры Скайри</a></div>
+      <a class="hero-release" href="news-item.html?id=android-27-0-0"><i></i>Android V27.0.0<span>Что нового</span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></a>
+      <h1><span>Всегда</span><br><span>на связи</span><em>.</em></h1>
+      <p class="intro">Zephyron — мессенджер для личных чатов, групп и звонков на Windows и Android.</p>
+      <div class="actions">
+        <a class="capsule white" href="downloads.html"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg>Скачать Zephyron</a>
+        <a class="capsule glass" href="#skyri"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M21.5 12.5c0-6.5-4-10-9.5-10a9.5 9.5 0 1 0 0 19c4 0 9.5-5.8 9.5-9Zm-.1.2h-4.1a4.6 4.6 0 0 0-4.6 4.6v4M7.5 13a5 5 0 0 0 3 2M8.8 9.5v.5m5.4-.5v.5"/></svg>Стикеры Скайри</a>
+      </div>
     </div>
-    <div class="signal" aria-hidden="true">
-  <div class="signal-grid"></div>
-  <div class="signal-orbit"></div><div class="signal-orbit signal-orbit-inner"></div>
-  <div class="signal-point"></div>
-  <img class="signal-mark" src="assets/icon.png" width="1254" height="1254" alt="">
-</div>
-
   </div>
 </section>
 
 <section class="dispatch" aria-label="Лента Zephyron">
-  <div class="wrap dispatch-layout"><div class="dispatch-title"><i aria-hidden="true"></i><strong>Табло Zephyron</strong></div>
-    <div class="dispatch-viewport"><div class="dispatch-belt"><ul><li><span>01</span><b>Windows 26.3.0</b><span>Видеозвонки</span></li><li><span>02</span><b>Android</b><span>Чаты на телефоне</span></li><li><span>03</span><b>Скайри</b><span>Фирменные стикеры</span></li><li><span>04</span><b>Frost Blur</b><span>Оформление</span></li></ul><ul aria-hidden="true"><li><span>01</span><b>Windows 26.3.0</b><span>Видеозвонки</span></li><li><span>02</span><b>Android</b><span>Чаты на телефоне</span></li><li><span>03</span><b>Скайри</b><span>Фирменные стикеры</span></li><li><span>04</span><b>Frost Blur</b><span>Оформление</span></li></ul><ul aria-hidden="true"><li><span>01</span><b>Windows 26.3.0</b><span>Видеозвонки</span></li><li><span>02</span><b>Android</b><span>Чаты на телефоне</span></li><li><span>03</span><b>Скайри</b><span>Фирменные стикеры</span></li><li><span>04</span><b>Frost Blur</b><span>Оформление</span></li></ul></div></div>
-    <button class="dispatch-toggle" type="button" aria-label="Остановить ленту" title="Остановить ленту" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path class="pause-icon" d="M9 5v14m6-14v14"/><path class="play-icon" d="m9 5 10 7-10 7Z"/></svg></button>
+  <div class="dispatch-layout">
+    <div class="dispatch-viewport"><div class="dispatch-belt"><ul><li><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M1 18a11 11 0 0 1 22 0Zm6-4a1.1 1.1 0 1 0 2.2 0A1.1 1.1 0 1 0 7 14Zm8 0a1.1 1.1 0 1 0 2.2 0A1.1 1.1 0 1 0 15 14Z"/><path d="m5 4 3 5m11-5-3 5"/></svg><b>Android V27.0.0</b><span>Новый дизайн</span></li><li><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="13.5" height="14" rx="3.5"/><path d="m15.5 10 5.4-3.4a.7.7 0 0 1 1.1.6v9.6a.7.7 0 0 1-1.1.6L15.5 14"/></svg><b>Windows 26.3.0</b><span>Видеозвонки</span></li><li><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M21.5 12.5c0-6.5-4-10-9.5-10a9.5 9.5 0 1 0 0 19c4 0 9.5-5.8 9.5-9Zm-.1.2h-4.1a4.6 4.6 0 0 0-4.6 4.6v4M7.5 13a5 5 0 0 0 3 2M8.8 9.5v.5m5.4-.5v.5"/></svg><b>Скайри</b><span>Фирменные стикеры</span></li><li><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 10 5-10 5L2 7ZM2 12l10 5 10-5M2 17l10 5 10-5"/></svg><b>Frost Blur</b><span>Оформление</span></li></ul><ul aria-hidden="true"><li><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M1 18a11 11 0 0 1 22 0Zm6-4a1.1 1.1 0 1 0 2.2 0A1.1 1.1 0 1 0 7 14Zm8 0a1.1 1.1 0 1 0 2.2 0A1.1 1.1 0 1 0 15 14Z"/><path d="m5 4 3 5m11-5-3 5"/></svg><b>Android V27.0.0</b><span>Новый дизайн</span></li><li><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="13.5" height="14" rx="3.5"/><path d="m15.5 10 5.4-3.4a.7.7 0 0 1 1.1.6v9.6a.7.7 0 0 1-1.1.6L15.5 14"/></svg><b>Windows 26.3.0</b><span>Видеозвонки</span></li><li><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M21.5 12.5c0-6.5-4-10-9.5-10a9.5 9.5 0 1 0 0 19c4 0 9.5-5.8 9.5-9Zm-.1.2h-4.1a4.6 4.6 0 0 0-4.6 4.6v4M7.5 13a5 5 0 0 0 3 2M8.8 9.5v.5m5.4-.5v.5"/></svg><b>Скайри</b><span>Фирменные стикеры</span></li><li><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 10 5-10 5L2 7ZM2 12l10 5 10-5M2 17l10 5 10-5"/></svg><b>Frost Blur</b><span>Оформление</span></li></ul><ul aria-hidden="true"><li><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M1 18a11 11 0 0 1 22 0Zm6-4a1.1 1.1 0 1 0 2.2 0A1.1 1.1 0 1 0 7 14Zm8 0a1.1 1.1 0 1 0 2.2 0A1.1 1.1 0 1 0 15 14Z"/><path d="m5 4 3 5m11-5-3 5"/></svg><b>Android V27.0.0</b><span>Новый дизайн</span></li><li><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="13.5" height="14" rx="3.5"/><path d="m15.5 10 5.4-3.4a.7.7 0 0 1 1.1.6v9.6a.7.7 0 0 1-1.1.6L15.5 14"/></svg><b>Windows 26.3.0</b><span>Видеозвонки</span></li><li><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M21.5 12.5c0-6.5-4-10-9.5-10a9.5 9.5 0 1 0 0 19c4 0 9.5-5.8 9.5-9Zm-.1.2h-4.1a4.6 4.6 0 0 0-4.6 4.6v4M7.5 13a5 5 0 0 0 3 2M8.8 9.5v.5m5.4-.5v.5"/></svg><b>Скайри</b><span>Фирменные стикеры</span></li><li><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 10 5-10 5L2 7ZM2 12l10 5 10-5M2 17l10 5 10-5"/></svg><b>Frost Blur</b><span>Оформление</span></li></ul></div></div>
+    <button class="dispatch-toggle round" type="button" aria-label="Остановить анимацию" title="Остановить анимацию" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path class="pause-icon" d="M9 5v14m6-14v14"/><path class="play-icon" d="m9 5 10 7-10 7Z"/></svg></button>
+  </div>
+</section>
+
+<section class="wrap section release-section card" aria-labelledby="latest">
+  <div>
+    <p class="eyebrow">Zephyron · Android</p>
+    <h2 id="latest">V27.0.0</h2>
+    <p class="intro">Крупнейшее обновление дизайна за всю историю Zephyron для Android.</p>
+  </div>
+  <div class="actions">
+    <a class="capsule white download-action" href="https://github.com/Revaofc7/zephyron-downloads/releases/download/V27.0.0_Mobile/zephyron_android_V27.0.0.apk" download="zephyron_android_V27.0.0.apk"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg><span>Скачать для Android</span></a>
+    <a class="capsule glass" href="news-item.html?id=android-27-0-0">Об обновлении</a>
   </div>
 </section>
 
 <section class="wrap highlights" aria-label="Возможности Zephyron">
-  <article><h2>Чаты и группы</h2><p>Переписывайся лично или собирай всех своих в одном чате.</p></article>
-  <article><h2>Голос и видео</h2><p>Созванивайся голосом и включай камеру в Windows-клиенте.</p></article>
-  <article><h2>Свой стиль</h2><p>Выбирай оформление переписки и отправляй стикеры Скайри.</p></article>
+  <article><div class="glyph"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4.6 16.8A9.1 9.1 0 0 1 2.3 11c0-4.7 4.4-8.5 9.7-8.5s9.7 3.8 9.7 8.5-4.3 8.5-9.7 8.5c-1.1 0-2.2-.2-3-.4L3.5 22Z"/><path d="M8 11h.1m3.9 0h.1m3.9 0h.1" stroke-width="2.5"/></svg></div><h2>Чаты и группы</h2><p>Переписывайся лично или собирай всех своих в одном чате.</p></article>
+  <article><div class="glyph"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="13.5" height="14" rx="3.5"/><path d="m15.5 10 5.4-3.4a.7.7 0 0 1 1.1.6v9.6a.7.7 0 0 1-1.1.6L15.5 14"/></svg></div><h2>Голос и видео</h2><p>Созванивайся голосом и включай камеру в Windows-клиенте.</p></article>
+  <article><div class="glyph"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 4c1 6 2 8 8 9-6 1-7 3-8 9-1-6-2-8-8-9 6-1 7-3 8-9ZM19 2v6m-3-3h6"/></svg></div><h2>Свой стиль</h2><p>Выбирай оформление переписки и отправляй стикеры Скайри.</p></article>
 </section>
 
 <section class="wrap section showcase" aria-label="Стикеры Скайри">
@@ -90,17 +97,10 @@
   <div class="gauge-grid"><article class="card gauge-card" data-gauge data-reveal style="--level:2"><h3>Отклик</h3><div class="gauge" aria-hidden="true"><div class="gauge-arc"></div><div class="gauge-marks"></div><div class="gauge-needle"><i></i></div><i class="gauge-hub"></i></div><p class="gauge-label">Лёгкие переходы</p><p>Переходы используют прозрачность и сдвиг.</p></article><article class="card gauge-card" data-gauge data-reveal style="--level:3"><h3>Медиа</h3><div class="gauge" aria-hidden="true"><div class="gauge-arc"></div><div class="gauge-marks"></div><div class="gauge-needle"><i></i></div><i class="gauge-hub"></i></div><p class="gauge-label">Бережная загрузка</p><p>Миниатюры открываются первыми, крупные стикеры — по выбору.</p></article><article class="card gauge-card" data-gauge data-reveal style="--level:1"><h3>Эффекты</h3><div class="gauge" aria-hidden="true"><div class="gauge-arc"></div><div class="gauge-marks"></div><div class="gauge-needle"><i></i></div><i class="gauge-hub"></i></div><p class="gauge-label">По настройкам</p><p>Сайт учитывает системное уменьшение движения.</p></article></div>
 </section>
 
-<section class="wrap section release-section" aria-labelledby="latest">
-  <div>
-    <p class="eyebrow">Windows • сборка 116</p><h2 id="latest">26.3.0</h2>
-    <p class="intro">Видеозвонки, новые стикеры и обновлённое оформление.</p>
-  </div>
-  <div class="actions"><a class="capsule white" href="changelog.html#windows">Что нового</a><a class="capsule glass" href="windows.html">Установка на Windows</a></div>
-</section>
 </main>
   <footer class="footer">
     <div class="wrap footer-inner">
-      <div><a class="brand" href="index.html"><img src="assets/wordmark.webp" width="680" height="114" alt="Zephyron"></a><p>Мессенджер для Windows и Android.</p></div>
+      <div><a class="brand" href="index.html"><img src="assets/wordmark.png" width="1202" height="206" alt="Zephyron"></a><p>Мессенджер для Windows и Android.</p></div>
       <nav aria-label="Разделы сайта">
         <a href="downloads.html">Загрузки</a><a href="news.html">Новости</a><a href="changelog.html">Обновления</a>
         <a href="technologies.html">Технологии</a><a href="games.html">Игры</a>
